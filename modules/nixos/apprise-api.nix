@@ -85,7 +85,7 @@ in
           APPRISE_ATTACH_DIR = cfg.attachDir;
         };
 
-        wantedBy = [ "netbox.target" ];
+        wantedBy = [ "multi-user.target" ];
         after = [ "network-online.target" ];
         wants = [ "network-online.target" ];
         serviceConfig = {
