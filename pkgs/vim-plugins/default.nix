@@ -41,12 +41,16 @@ in
 
   dashboard-nvim = vimUtils.buildVimPlugin {
     pname = "dashboard-nvim";
-    version = "0-unstable-2026-04-17-1";
+    version = "0-unstable-2026-12-18";
     src = fetchFromGitHub {
       owner = "skyethepinkcat";
       repo = "dashboard-nvim";
-      rev = "fbfada3";
-      hash = "sha256-5y+hK6ZlnwzCxfDaWDMwl1fljgWjFUGAF2iZo0Zc508=";
+      rev = "1803b2a56fbe1abe699bd5230dd99d99a52d4318";
+      hash = "sha256-s7Y4WpRZdD2be/aEiNE83soO6VvDaYaQQS3XrKDX2rs=";
+    };
+    passthru.updateScript = nix-update-script {
+      attrPath = "vimPlugins.dashboard-nvim";
+      extraArgs = [ "--version=branch=1803b2a56fbe1abe699bd5230dd99d99a52d4318" ];
     };
     meta = {
       meta = {

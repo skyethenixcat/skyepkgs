@@ -17,11 +17,11 @@ stdenvNoCC.mkDerivation (
   in
   {
     pname = "claude";
-    version = "18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30";
+    version = "19.39161.4,bdcc341237f0c18e7a65968e2f60a781969860d6";
 
     src = fetchzip {
       url = "https://downloads.claude.ai/releases/darwin/universal/${version1}/Claude-${version2}.zip";
-      hash = "sha256-MUwlcvSrR7xz9Xle+KF+9FAuJHT97dieL5rqW/BO+9E=";
+      hash = "sha256-rU3DaYAkD0Gt82+p5Z9jR3pxTAVZ89/8olAk/OoPrs0=";
       stripRoot = false;
     };
 

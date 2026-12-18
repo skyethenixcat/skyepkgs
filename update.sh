@@ -24,12 +24,22 @@ discover_updatable() {
       in builtins.concatStringsSep "\n" (
         builtins.filter (n: pkgs.${n} ? passthru && pkgs.${n}.passthru ? updateScript) names
       )' 2>/dev/null
+  echo
+  # vimPlugins live under legacyPackages (not packages); emit as vimPlugins.<name>
+  nix eval --raw "${FLAKE_ROOT}#legacyPackages.${SYSTEM}.vimPlugins" \
+    --apply 'pkgs:
+      let names = builtins.attrNames pkgs;
+      in builtins.concatStringsSep "\n" (
+        map (n: "vimPlugins.${n}") (
+          builtins.filter (n: pkgs.${n} ? passthru && pkgs.${n}.passthru ? updateScript) names
+        )
+      )' 2>/dev/null
 }
 
 if [[ $# -eq 0 ]]; then
-  mapfile -t packages < <(discover_updatable)
+  mapfile -t packages < <(discover_updatable | grep -v '^$')
 elif [[ "$1" == "--list" ]]; then
-  discover_updatable
+  discover_updatable | grep -v '^$'
   exit 0
 else
   packages=("$@")

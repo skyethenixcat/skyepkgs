@@ -5,13 +5,13 @@
 
 python3Packages.buildPythonApplication rec {
   pname = "opencode-monitor";
-  version = "1.0.5";
+  version = "1.0.6";
   pyproject = true;
 
   src = python3Packages.fetchPypi {
     pname = "opencode_monitor";
     inherit version;
-    sha256 = "sha256-HLP8C3lepulaZegybG5QdsNUqel+uFqvet6kb5NEaYs=";
+    sha256 = "sha256-TzQxQ0YtJczQ5cRowRxVoI/WbF6wY3nR0gvHN3uDtLw=";
   };
 
   build-system = with python3Packages; [

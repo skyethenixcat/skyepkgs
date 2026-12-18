@@ -9,7 +9,7 @@ GEM
       optimist (~> 3.1)
     highline (3.1.2)
       reline
-    io-console (0.9.5)
+    io-console (0.9.6)
     logger (1.7.0)
     molinillo (0.8.0)
     optimist (3.2.1)
@@ -69,8 +69,8 @@ GEM
       molinillo (~> 0.6)
       semantic_puppet (~> 1.0)
     racc (1.8.1)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     rgen (0.10.2)
     semantic_puppet (1.1.1)
     syslog (0.4.0)
@@ -97,7 +97,7 @@ GEM
       puppet-lint-unquoted_string-check (~> 4.0)
       puppet-lint-variable_contains_upcase (~> 3.0)
       puppet-lint-version_comparison-check (~> 3.0)
-    yard (0.9.46)
+    yard (0.9.47)
 
 PLATFORMS
   ruby
