@@ -13,7 +13,7 @@ let
 in
 py.pkgs.buildPythonApplication (finalAttrs: {
   pname = "apprise-api";
-  version = "2.4.0";
+  version = "2.1.0";
   pyproject = true;
   __structuredAttrs = true;
 
@@ -21,7 +21,7 @@ py.pkgs.buildPythonApplication (finalAttrs: {
     owner = "caronc";
     repo = "apprise-api";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-3RTjM+4Q99I7wzHWmQB0dHfiF3NglKFggGyN+GfxxPQ=";
+    hash = "sha256-ZQoI3r5sW4aLZRSynGNI7fPqLDQHyTMBeP3Wi5jFcEs=";
   };
 
   build-system = [
